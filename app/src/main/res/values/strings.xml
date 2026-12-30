@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Bhikhari Ji</string>
+    <string name="brand_tagline_hi">मानवता की सेवा – सबका साथ</string>
+    <string name="brand_tagline_en">Service to Humanity – Together for All</string>
+    <string name="phone_number">+91-98765-43210</string>
+    <string name="email_address">info@bhikhariji.org</string>
+    <string name="location_text">Patna, Bihar, India</string>
+    <string name="upi_id">bhikhariji@upi</string>
+    <string name="cd_brand_logo">Bhikhari Ji Logo</string>
+    <string name="cd_menu">Open navigation menu</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_call">Call Helpline</string>
+    <string name="cd_email">Send Email</string>
+</resources>

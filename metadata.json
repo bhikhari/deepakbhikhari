@@ -1,0 +1,6 @@
+{
+  "name": "Bhikhari Ji",
+  "description": "मानवता की सेवा – सबका साथ। दिव्यांग, बीमार, बेघर, पशु-पक्षियों और प्रकृति संरक्षण के लिए समर्पित सामाजिक संस्था।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
